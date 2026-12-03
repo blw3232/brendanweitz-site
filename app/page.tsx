@@ -124,8 +124,8 @@ export default function Home() {
             </li>
 
             <li>
-              <strong>Amazon × Meta</strong> — Expanding creator
-              commerce through Facebook and Instagram affiliate
+              <strong>Amazon × Facebook</strong> — Expanding creator
+              commerce through Facebook affiliate
               partnerships.
               {" "}
               <a
