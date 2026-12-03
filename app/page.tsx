@@ -71,7 +71,7 @@ export default function Home() {
           <h3>What I’ve been working on</h3>
 
           <p>
-            A few partnerships and products I’ve helped bring to life in 2026.
+            A few partnerships and products I’ve helped bring to life recently.
           </p>
 
           <ul>
@@ -134,8 +134,20 @@ export default function Home() {
                 rel="noopener noreferrer"
               >
                 Meta Newsroom
-              </a>
-            </li>
+                
+<li>
+  <strong>Amazon × Adobe</strong> — Bringing creator
+  commerce into Adobe Express through a native integration
+  that simplifies content creation and monetization.
+  {" "}
+  <a
+    href="https://www.instagram.com/p/DgLPRk1FUiO/"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Announcement
+  </a>
+</li>
           </ul>
         </section>
 
