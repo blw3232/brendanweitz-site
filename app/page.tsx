@@ -124,8 +124,8 @@ export default function Home() {
             </li>
 
             <li>
-              <strong>Amazon × Facebook</strong> — Expanding creator
-              commerce through Facebook affiliate
+              <strong>Amazon × Meta</strong> — Expanding creator
+              commerce through Facebook and Instagram affiliate
               partnerships.
               {" "}
               <a
@@ -134,6 +134,116 @@ export default function Home() {
                 rel="noopener noreferrer"
               >
                 Meta Newsroom
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <hr />
+
+        <section>
+          <h3>Investing</h3>
+
+          <p>
+            My current investment interests lie in companies advancing
+            U.S. national interests across defense, aviation, education,
+            aerospace, and manufacturing.
+          </p>
+
+          <p>
+            I’m particularly interested in backing ambitious founders
+            building businesses that strengthen America’s industrial
+            and technological capabilities.
+          </p>
+        </section>
+
+        <hr />
+
+        <section>
+          <h3>Conversations</h3>
+
+          <p>
+            A few conversations on entrepreneurship, technology,
+            and the future of commerce.
+          </p>
+
+          <ul>
+            <li>
+              <strong>HubSpot Media — Off the Record</strong> — A
+              conversation with Brett Dashevsky at Cannes Lions 2025
+              on the creator economy and scaling creator commerce
+              at Amazon.
+              {" "}
+              <a
+                href="https://www.linkedin.com/posts/brettdash_offtherecord-hubspotmediapartner-activity-7345854916705349633-0-t0"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Watch
+              </a>
+            </li>
+
+            <li>
+              <strong>Across the Funnel</strong> — From product
+              validation to go-to-market strategy at Journey.
+              {" "}
+              <a
+                href="https://hyperengage.io/podcast/ep53-from-product-validation-to-gtm-motion-at-journey-io-a-medium-for-storytelling-ft-brendan-weitz-co-founder-journey"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Listen
+              </a>
+            </li>
+
+            <li>
+              <strong>B2B SaaS Podcast</strong> — Scaling Journey
+              through product-led growth.
+              {" "}
+              <a
+                href="https://music.amazon.de/podcasts/cec88c22-6162-4e87-ae0d-1996b2c79aa9/episodes/9e3b5e93-4d73-4182-8641-35a9d6205133/b2b-saas-podcast-how-we-scaled-our-saas-past-200-customers-with-product-led-growth"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Listen
+              </a>
+            </li>
+
+            <li>
+              <strong>Customer Led Growth</strong> — Navigating
+              product marketing and stakeholder engagement.
+              {" "}
+              <a
+                href="https://podcasts.apple.com/us/podcast/customer-led-growth/id1688048355"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Listen
+              </a>
+            </li>
+
+            <li>
+              <strong>The Revenue Architect</strong> — How to sell
+              to decision makers when you can’t get in the room.
+              {" "}
+              <a
+                href="https://www.therevenuearchitect.com/p/how-to-sell-to-decision-makers-when"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Listen
+              </a>
+            </li>
+
+            <li>
+              <strong>Sacra</strong> — Building the Webflow for sales.
+              {" "}
+              <a
+                href="https://sacra.com/research/brendan-weitz-journey-slides-sales/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Read
               </a>
             </li>
           </ul>
