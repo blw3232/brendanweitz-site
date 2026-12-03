@@ -41,20 +41,22 @@ export default function Home() {
             </p>
 
             <h2>
-              Founder, Investor, GM / Head of BD @ Consumer Internet, AdTech, B2B SaaS
-            </h2>
+            
+<p>
+  I’m a founder, operator, and investor interested in the intersection of technology, commerce, and consumer behavior.
+</p>
 
-            <p>
-              I currently lead worldwide partnerships for Amazon Creators &amp; Social Marketing.
-            </p>
+<p>
+  Today, I lead worldwide partnerships for Amazon, working with the world’s largest social platforms to shape the future of commerce.
+</p>
 
-            <p>
-              Previously I co-founded Journey (YC W21), launched new markets at Quora/AdRoll, and slung FB Ads before there was a news feed (or mobile!).
-            </p>
-          </div>
-        </div>
+<p>
+  Previously, I co-founded Journey (YC W21), helped scale Quora and AdRoll into new markets, and slung Facebook ads before there was a News Feed (or mobile!).
+</p>
 
-        <hr />
+<p>
+  I enjoy building businesses, backing ambitious founders, and figuring out what’s next.
+</p>
 
         <h3>Experience</h3>
 
