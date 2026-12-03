@@ -58,25 +58,76 @@ export default function Home() {
   I enjoy building businesses, backing ambitious founders, and figuring out what’s next.
 </p>
 
-        <h3>Experience</h3>
+        <h3>What I've been working on</h3>
 
-        <ul>
-          <li>
-            <strong>Amazon</strong> — Principal, WW Creators &amp; Social (2024 – Present)
-          </li>
-          <li>
-            <strong>Journey (YC W21)</strong> — Co-Founder &amp; CBO (2021 – 2024)
-          </li>
-          <li>
-            <strong>Quora</strong> — GM (2018 – 2021)
-          </li>
-          <li>
-            <strong>AdRoll / NextRoll</strong> — Senior Director, Business Development (2012 – 2018)
-          </li>
-          <li>
-            <strong>Facebook</strong> — Client Partner (2010 – 2012)
-          </li>
-        </ul>
+<p>
+  A few partnership + products I've helped bring to life in 2026.
+</p>
+
+<ul>
+  <li>
+    <strong>Amazon × Instagram</strong> — Bringing native
+    affiliate shopping to Instagram Reels and posts.
+    {" "}
+    <a
+      href="https://www.wired.com/story/instagram-is-bringing-amazon-affiliate-links-directly-to-reels-and-posts/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      WIRED
+    </a>
+  </li>
+
+  <li>
+    <strong>Amazon × YouTube</strong> — Bringing Amazon
+    into YouTube's Shopping Affiliate Program.
+    {" "}
+    <a
+      href="https://blog.youtube/news-and-events/youtube-shopping-amazon-creator-affiliates/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      YouTube
+    </a>
+    {" · "}
+    <a
+      href="https://techcrunch.com/2026/08/27/youtube-now-lets-creators-tag-amazon-products-and-earn-commissions-from-purchases/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      TechCrunch
+    </a>
+  </li>
+
+  <li>
+    <strong>Amazon × Pinterest</strong> — Enabling creators
+    to monetize product recommendations through native
+    affiliate integrations.
+    {" "}
+    <a
+      href="https://newsroom.pinterest.com/en-GB/news/amazon-storefront-linking/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Pinterest Newsroom
+    </a>
+  </li>
+
+  <li>
+    <strong>Amazon × Meta</strong> — Expanding creator
+    commerce through Facebook and Instagram affiliate
+    partnerships.
+    {" "}
+    <a
+      href="https://af-za.facebook.com/business/news/ai-and-creators-product-discovery"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Meta Newsroom
+    </a>
+  </li>
+</ul>
+
 
         <p className="footer">© {new Date().getFullYear()} Brendan Weitz</p>
       </div>
